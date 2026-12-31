@@ -19,7 +19,7 @@ const blogCollection = defineCollection({
         .array(),
       searchTerms: z.string().min(1).array().optional(),
       published_at: z.union([z.date(), z.string()]),
-      last_modified_at: z.union([z.date(), z.string()]),
+      last_modified_at: z.union([z.date(), z.string()]).optional(),
       draft: z.boolean().optional(),
       featured: z.boolean().optional(),
       image: z.string().optional(),
